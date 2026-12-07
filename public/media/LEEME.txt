@@ -1,0 +1,16 @@
+RECURSOS DE LA INFOGRAFÍA
+
+Cada archivo está en la carpeta de su proyecto y se vincula por su ruta en
+src/data/nodes.js (por ejemplo 'tp1/fondo inicio.png'). Los nombres pueden
+tener espacios y mayúsculas: la ruta tiene que coincidir exactamente.
+
+tp1/           fondo inicio, fondo 1 a fondo 6, fondo final (.png) · tp1 gameplay.mp4
+tp2/           Proceso 1 a 5, Videomapping 1 a 7 (.png) · videomapping final.mp4
+tp3/           Vista 1 a 6, Proceso 1 a 4 (.png) · tp3 gameplay.mp4
+referencias/   Brainwave Art.png, Cosmic Flow.png, Frozen.png,
+               roblox pizza.png, tapa vespertine.jpg
+herramientas/  (vacía; opcional)
+
+Para sumar un archivo, guardalo en su carpeta y agregá su ruta en
+src/data/nodes.js. Si un archivo falta, el panel muestra un espacio
+«pendiente» con la ruta que no encuentra.
