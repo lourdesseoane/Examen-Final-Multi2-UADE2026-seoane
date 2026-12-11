@@ -42,4 +42,11 @@ export const relations = [
     text: 'Cómo fue cambiando mi manera de utilizar herramientas digitales e inteligencia artificial durante la cursada.',
     bend: 3.4,
   },
+  {
+    id: 'tp2-herramientas',
+    from: 'mapping',
+    to: 'herramientas',
+    text: 'Relación entre generación audiovisual y videomapping mediante Google Flow y Resolume Arena.',
+    bend: 2.6,
+  },
 ]
